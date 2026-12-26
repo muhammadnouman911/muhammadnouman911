@@ -2,7 +2,7 @@
 
 **AI Researcher | Multimodal Learning, Computer Vision and Generative AI**
 
-I am a hosted researcher at AITeC, National Centre for Physics (NCP), Islamabad, and a BS Software Engineering graduate of the University of Haripur (CGPA 3.71/4.00). I work on multimodal models that run on affordable hardware, and I am seeking a PhD position in AI, machine learning or computer vision.
+I am a hosted researcher at AITeC, National Centre for Physics (NCP), Islamabad, and a BS Software Engineering graduate of the University of Haripur (CGPA 3.71/4.00). I work on multimodal models that run on affordable hardware, and I am seeking a research-focused master’s programme in AI, machine learning or computer vision.
 
 ## Current work
 
@@ -31,4 +31,4 @@ Python, PyTorch, TensorFlow, OpenCV, Scikit-learn, Docker, CUDA, Linux, Git
 
 ## Contact
 
-[Email](mailto:muhammadnoumanf22@gmail.com) | [LinkedIn](https://www.linkedin.com/in/muhammad-nouman-f22/)
+[Website](https://muhammad-nouman-f22.netlify.app) | [Email](mailto:muhammadnoumanf22@gmail.com) | [LinkedIn](https://www.linkedin.com/in/muhammad-nouman-f22/)
